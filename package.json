@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@contentstack/management": "^1.29.1",
-    "next": "15.5.14",
+    "next": "15.5.18",
     "react": "19.1.0",
     "react-dom": "19.1.0",
     "server-only": "^0.0.1"
